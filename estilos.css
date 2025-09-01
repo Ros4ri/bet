@@ -1,0 +1,121 @@
+/* Contenedor general */
+#contenedor {
+    width: 90%;
+    margin: auto;
+    background-color: #d9d9d9;
+    padding: 10px;
+}
+
+/* Encabezado */
+#encabezado {
+    background-color: #ffd700;
+    text-align: center;
+    padding: 10px;
+}
+
+#encabezado h1 {
+    color: white;
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Menú principal */
+#menu {
+    background-color: #4d4d4d; /* Gris oscuro */
+    text-align: center;
+    padding: 8px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+}
+
+#menu a:hover {
+    color: yellow;
+}
+
+/* Barra lateral */
+#izquierda {
+    float: left;
+    width: 20%;
+    background-color: #666;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 900px;
+}
+
+#izquierda h5 {
+    margin: 10px 0;
+}
+
+#izquierda a {
+    color: white;
+    text-decoration: none;
+}
+
+#izquierda a:hover {
+    color: #ffd700;
+}
+
+#izquierda p {
+    font-size: 12px;
+    color: yellow;
+}
+
+/* Sección derecha (contenido principal) */
+#derecha {
+    float: right;
+    width: 75%;
+    background-color: #c0c0c0;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#derecha img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+#derecha h1 {
+    text-align: center;
+    font-size: 24px;
+}
+
+#derecha h5 {
+    text-align: center;
+    font-size: 16px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+#derecha p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Imagen de éxito */
+#derecha img[alt="Éxito para todos"] {
+    display: block;
+    margin: auto;
+    width: 150px;
+}
+
+/* Pie de página */
+#piepagina {
+    clear: both;
+    background-color: #7A288A;
+    text-align: center;
+    padding: 8px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+#piepagina h6 {
+    margin: 0;
+    font-size: 12px;
+    color: white;
+}
